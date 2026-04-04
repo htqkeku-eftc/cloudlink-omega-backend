@@ -58,6 +58,8 @@ docker run -d \
 
   mariadb:latest
 
+
+//或者：docker run -d --name mariadb-container -e MYSQL_ROOT_PASSWORD=@qwert123456 -p 3306:3306 mariadb:latest
 ```
 
 连接mariadb服务器:
